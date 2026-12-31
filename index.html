@@ -175,7 +175,7 @@ footer b{color:var(--text)}
 <div class="card" id="results"><h2>Your estimate</h2><div id="tag"></div><table class="res" id="out"></table><div id="tdiunote"></div></div>
 
 <div class="card"><h2>How the math works</h2><small>The VA does not add ratings together. It uses "whole person" math (38 CFR 4.25): start with the biggest rating, then each next rating only counts against the part of you that is still "able." The result is rounded to the nearest 10 (85 rounds up to 90; 84 rounds down to 80). If you have conditions on both arms or on both legs, the VA combines those first and adds 10% more (the "bilateral factor," 38 CFR 4.26). This tool applies that bonus only when you have entered both a left and a right side.<br><br>
-Pay amounts: official VA 2026 rates, <b>effective December 1, 2025</b>, from <a href="https://www.va.gov/disability/compensation-rates/veteran-rates/" target="_blank" rel="noopener">va.gov/disability/compensation-rates/veteran-rates/</a> (checked Oct 13, 2026). Special monthly compensation (SMC) and other extras are not included.</small></div>
+Pay amounts: official VA 2027 rates, <b>effective December 1, 2026</b>, from <a href="https://www.va.gov/disability/compensation-rates/veteran-rates/" target="_blank" rel="noopener">va.gov/disability/compensation-rates/veteran-rates/</a> (checked Dec 31, 2026). Special monthly compensation (SMC) and other extras are not included.</small></div>
 
 <footer><b>Need to talk to someone right now?</b> The Veterans Crisis Line is free and open 24/7. Dial <b>988, then press 1</b>, or text <b>838255</b>.</footer>
 </div>
@@ -184,17 +184,17 @@ Pay amounts: official VA 2026 rates, <b>effective December 1, 2025</b>, from <a 
 
 <script>
 /* SOURCE: https://www.va.gov/disability/compensation-rates/veteran-rates/
-   "Effective December 1, 2025" (2026 rates), page last updated Dec 2, 2025; verified Oct 13, 2026.
+   "Effective December 1, 2026" (2027 rates), page last updated Dec 17, 2026; verified Dec 31, 2026.
    Columns: [alone, spouse, spouse+1par, spouse+2par, 1par, 2par, child, child+spouse, child+sp+1par, child+sp+2par, child+1par, child+2par, addChildU18, addChildSchool, spouseAA] */
-var R10=180.42,R20=356.66,T={
-30:[552.47,617.47,669.47,721.47,604.47,656.47,596.47,666.47,718.47,770.47,648.47,700.47,32,105,61],
-40:[795.84,882.84,952.84,1022.84,865.84,935.84,853.84,947.84,1017.84,1087.84,923.84,993.84,43,140,81],
-50:[1132.90,1241.90,1329.90,1417.90,1220.90,1308.90,1205.90,1322.90,1410.90,1498.90,1293.90,1381.90,54,176,101],
-60:[1435.02,1566.02,1671.02,1776.02,1540.02,1645.02,1523.02,1663.02,1768.02,1873.02,1628.02,1733.02,65,211,121],
-70:[1808.45,1961.45,2084.45,2207.45,1931.45,2054.45,1910.45,2074.45,2197.45,2320.45,2033.45,2156.45,76,246,141],
-80:[2102.15,2277.15,2417.15,2557.15,2242.15,2382.15,2219.15,2406.15,2546.15,2686.15,2359.15,2499.15,87,281,161],
-90:[2362.30,2559.30,2717.30,2875.30,2520.30,2678.30,2494.30,2704.30,2862.30,3020.30,2652.30,2810.30,98,317,181],
-100:[3938.58,4158.17,4334.41,4510.65,4114.82,4291.06,4085.43,4318.99,4495.23,4671.47,4261.67,4437.91,109.11,352.45,201.41]};
+var R10=186.92,R20=369.50,T={
+30:[572.36,640.36,694.36,748.36,626.36,680.36,617.36,690.36,744.36,798.36,671.36,725.36,33,109,62],
+40:[824.49,915.49,988.49,1061.49,897.49,970.49,884.49,981.49,1054.49,1127.49,957.49,1030.49,45,146,83],
+50:[1173.68,1286.68,1377.68,1468.68,1264.68,1355.68,1249.68,1370.68,1461.68,1552.68,1340.68,1431.68,56,182,105],
+60:[1486.68,1622.68,1731.68,1840.68,1595.68,1704.68,1577.68,1722.68,1831.68,1940.68,1686.68,1795.68,67,219,125],
+70:[1873.55,2032.55,2159.55,2286.55,2000.55,2127.55,1979.55,2148.55,2275.55,2402.55,2106.55,2233.55,79,255,146],
+80:[2177.83,2359.83,2505.83,2651.83,2323.83,2469.83,2298.83,2492.83,2638.83,2784.83,2444.83,2590.83,90,292,166],
+90:[2447.34,2651.34,2815.34,2979.34,2611.34,2775.34,2583.34,2801.34,2965.34,3129.34,2747.34,2911.34,101,328,188],
+100:[4080.37,4307.87,4490.45,4673.03,4262.95,4445.53,4232.51,4474.47,4657.05,4839.63,4415.09,4597.67,113.04,365.14,208.66]};
 // Core math, shared by index.html (inlined) and test.js
 function combine(list){ // 38 CFR 4.25 Combined Ratings Table: sort high->low, round each step to whole number
   var r=list.filter(function(x){return x>0}).sort(function(a,b){return b-a}),v=0;
