@@ -34,7 +34,7 @@ a{color:var(--blue)}a:hover{color:#a8c4ee}
 
 .step{display:flex;gap:14px;align-items:flex-start}
 .num{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid var(--brass);color:var(--brass);font:800 1.3rem/30px var(--head);text-align:center}
-.step>div{flex:1;min-width:0}
+.step>div:not(.num){flex:1;min-width:0}
 
 :focus-visible{outline:3px solid var(--brass);outline-offset:2px}
 button{font:inherit;cursor:pointer;color:var(--text)}
